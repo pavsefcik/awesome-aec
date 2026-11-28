@@ -761,6 +761,11 @@ Mobile field-management app for tasks, plans and punch lists.
 **Market:** Strong with subcontractors and site teams in US and Europe; practical, mobile-first adoption. **Established (field).** Hilti.
 **Buyer:** subcontractors · site teams
 
+#### [SiteView360](https://www.anleggtech.no/en/siteview360)
+Desktop app (macOS, Windows) that turns 360 camera or phone video of a site walk into a Street View-style tour on a map, processed locally without upload.
+**Market:** Early-stage; Norwegian vendor, free edition plus a one-time paid Pro license. Regional adoption is not established. **Emerging.**
+**Buyer:** contractors · site teams · project managers
+
 ---
 
 ---
