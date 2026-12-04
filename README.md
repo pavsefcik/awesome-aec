@@ -174,6 +174,11 @@ Browser-based 2D room sketches from measurements, with furniture layouts and fre
 **Market:** Public web app for early layout studies. Regional adoption is not independently established.
 **Buyer:** property owners · interior space planners
 
+#### [TrueDraft CAD](https://www.truedraftcad.com)
+Open-source (AGPL-3.0) browser-based 2D/3D architectural floor plan CAD studio with DXF/PDF import, live 3D walkthroughs, and scaled PDF, AutoCAD R12 DXF, OBJ, and 3D-printable STL export ([source](https://github.com/truedraftcad/truedraft-cad)).
+**Market:** Public web app and open-source project; free in browser with optional one-time export packs. **Emerging (open source).**
+**Buyer:** architects · drafters · interior space planners · property owners
+
 ---
 
 ---
