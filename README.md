@@ -1,7 +1,7 @@
 # Awesome AEC
 
 A working inventory of software, platforms and tools used across architecture, engineering,
-construction and the built environment — **124 entries across 18 categories**.
+construction and the built environment — **125 entries across 18 categories**.
 
 Each entry follows the same shape:
 
@@ -760,6 +760,11 @@ AI construction progress tracking from site imagery.
 Mobile field-management app for tasks, plans and punch lists.
 **Market:** Strong with subcontractors and site teams in US and Europe; practical, mobile-first adoption. **Established (field).** Hilti.
 **Buyer:** subcontractors · site teams
+
+#### [Bidbacker](https://bidbacker.com/?utm_source=github-awesome-aec&utm_medium=github&utm_campaign=bidbacker)
+Bid desk for electrical subs on data center and backup power work: UPS, generators, switchgear. Each invitation read within a day, you set the price.
+**Market:** US public and private bids; early-stage. **Emerging.**
+**Buyer:** electrical subcontractors · estimators
 
 ---
 
