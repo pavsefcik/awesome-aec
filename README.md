@@ -761,6 +761,11 @@ Mobile field-management app for tasks, plans and punch lists.
 **Market:** Strong with subcontractors and site teams in US and Europe; practical, mobile-first adoption. **Established (field).** Hilti.
 **Buyer:** subcontractors · site teams
 
+#### [Trade BOM Normalizer](https://cincinnatus-management.github.io/trade-bom-normalizer/)
+Browser tool that cleans contractor material takeoff spreadsheets into ERP-ready quote lines: mixed trade units, pack rounding, per-trade waste factors and ERP import templates (Eclipse, Prophet 21, Accubid, ConEst). Files never leave the browser. Free, MIT-licensed, from a small US supplier-side toolmaker.
+**Market:** New (published December 2026) with no measured US/FR/CH/DE adoption to cite; listed here as a free option for estimators and supply-house quote desks. **Experimental.**
+**Buyer:** estimators · supply-house quote desks · electrical contractors
+
 ---
 
 ---
