@@ -1,7 +1,7 @@
 # Awesome AEC
 
 A working inventory of software, platforms and tools used across architecture, engineering,
-construction and the built environment — **124 entries across 18 categories**.
+construction and the built environment — **128 entries across 18 categories**.
 
 Each entry follows the same shape:
 
@@ -725,6 +725,11 @@ Collaborative 3D model review and issue tracking.
 PDF markup, drawing review and document collaboration.
 **Market:** Extremely strong in US construction; also widely used in CH, DE and FR for drawing review. **Established.**
 **Buyer:** contractors · architects · engineers
+
+#### [Planispan](https://github.com/planispan/planispan)
+Local PDF measurement and quantity takeoff with vector snapping, revision comparison and spreadsheet export.
+**Market:** MIT-licensed web and desktop app. Country-level adoption data is unavailable. **Emerging.**
+**Buyer:** estimators · contractors · architects
 
 #### [Bentley ProjectWise](https://www.bentley.com/software/projectwise/)
 Enterprise CDE for engineering documents and models.
