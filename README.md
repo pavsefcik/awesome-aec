@@ -1,7 +1,7 @@
 # Awesome AEC
 
 A working inventory of software, platforms and tools used across architecture, engineering,
-construction and the built environment — **124 entries across 18 categories**.
+construction and the built environment — **128 entries across 18 categories**.
 
 Each entry follows the same shape:
 
@@ -679,6 +679,11 @@ Laser scanning (VLX/MLX) and indoor digital-twin platform.
 Open-source drone photogrammetry and mapping.
 **Market:** Global open-source community; used where cost control and data ownership matter. **Growing (open source).**
 **Buyer:** drone operators · GIS teams
+
+#### [CADground](https://github.com/flatlogic/cadground)
+Open-source 3D agent harness for inspecting real-world scans, taking measurements and reconstructing editable CAD geometry.
+**Market:** Open-source inspection and scan-to-CAD workflows, licensed GPL-3.0-only. **Emerging.**
+**Buyer:** surveyors · scan-to-CAD teams · infrastructure inspectors
 
 #### [Cintoo](https://www.cintoo.com/)
 Cloud platform for scan data, BIM comparison and collaboration.
