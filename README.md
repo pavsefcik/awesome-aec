@@ -761,6 +761,11 @@ Mobile field-management app for tasks, plans and punch lists.
 **Market:** Strong with subcontractors and site teams in US and Europe; practical, mobile-first adoption. **Established (field).** Hilti.
 **Buyer:** subcontractors · site teams
 
+#### [SpecBookLog](https://specbooklog.com/)
+Browser-local CSI MasterFormat spec book PDF to submittal log parser with page read-back, addendum diff, and Procore 21-column / Autodesk Build CSV / clean 8-column Excel export; text-based PDFs only, no upload. Free division preview; $69 one-time licence.
+**Market:** Early-stage, focused on North American CSI MasterFormat workflows; regional adoption data not independently verified. **Emerging.**
+**Buyer:** contractors · estimators · project managers · subcontractors
+
 ---
 
 ---
