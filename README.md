@@ -582,6 +582,11 @@ Open-source BIM authoring built on Blender.
 **Market:** Developer-oriented; used in custom BIM solutions rather than by typical design teams. **Emerging (open source).**
 **Buyer:** .NET developers
 
+#### [SteelFlow](https://ultratechai.net/steelflow/?utm_source=awesome-aec&utm_medium=directory)
+Checks IFC exports of steel models (Tekla, Advance Steel, Revit, SDS/2) and returns an Excel material take-off, a model check (missing weights and materials, duplicates, clashes) and cutting plans.
+**Market:** New (2026), built in Estonia (EU); no adoption data yet for FR, CH, DE or US. **Experimental.**
+**Buyer:** steel detailers · fabricators · estimators / procurement
+
 ---
 
 ---
