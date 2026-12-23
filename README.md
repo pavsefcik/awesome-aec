@@ -501,6 +501,11 @@ Real-time structural design and analysis with live carbon feedback.
 **Market:** Niche/early-stage; market presence likely limited and project-specific. Incubated within StructureCraft, Vancouver. **Emerging.**
 **Buyer:** structural engineers
 
+#### [Cvil calculators](https://cvil.nl/calculators/)
+Free browser calculators for the Eurocodes with the Dutch National Annexes: wind, load combinations, beams and concrete sections, showing clause, formula and values per step.
+**Market:** Early-stage, in beta; limited to the Netherlands. **Emerging.**
+**Buyer:** structural engineers · architects · students
+
 #### [MagiCAD](https://www.magicad.com/)
 MEP design and calculation inside BIM platforms.
 **Market:** Especially established in Northern Europe and DACH; relevant where Revit-based MEP design is standardized. **Established.**
