@@ -174,6 +174,11 @@ Browser-based 2D room sketches from measurements, with furniture layouts and fre
 **Market:** Public web app for early layout studies. Regional adoption is not independently established.
 **Buyer:** property owners · interior space planners
 
+#### [DIY Calculator](https://diycalculator.org/)
+Browser-based construction, concrete, masonry, retaining-wall, and material estimators running locally without sign-up.
+**Market:** Public web app for quick material and volume takeoffs. Regional adoption is not independently established.
+**Buyer:** contractors · homeowners · estimators
+
 ---
 
 ---
