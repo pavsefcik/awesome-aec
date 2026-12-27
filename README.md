@@ -557,6 +557,11 @@ Revit plugin that automates MEPF tagging and annotation of shop drawings, with n
 
 ## Open BIM, Interoperability & Data
 
+#### [Facetline](https://facetline.onrender.com/)
+Free local IFC/IDS failure reports and compatible-export comparison, powered by IfcTester. The included Revit integration has not been tested inside Revit.
+**Market:** Early release; adoption is not established. **Experimental.**
+**Buyer:** BIM managers · model checkers
+
 #### [Speckle](https://speckle.systems/)
 Open platform for sharing and versioning AEC model data.
 **Market:** Strong with computational and openBIM-oriented teams globally; growing in CH, DE, FR and US. **Growing.** ⚠ Funding figures conflict across sources (Suffolk Technologies investment, Apr 2026).
