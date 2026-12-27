@@ -685,6 +685,11 @@ Cloud platform for scan data, BIM comparison and collaboration.
 **Market:** Growing in scan-to-BIM and construction QA; relevant across Europe and North America. **Growing.**
 **Buyer:** scan-to-BIM teams · construction QA
 
+#### [Floorprint](https://floorprint.pages.dev/floorprint/en/)
+iPhone app that scans rooms with the LiDAR sensor and creates floor plans with approximate dimensions. Single-room PDFs are free; DXF and IFC4 export are one-time purchases.
+**Market:** Available in the App Store. Regional adoption is not independently established.
+**Buyer:** property owners · contractors · architects
+
 ---
 
 ---
